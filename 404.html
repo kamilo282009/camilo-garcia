@@ -22,33 +22,28 @@
 
     <div class="grain" aria-hidden="true"></div>
 
-    <!-- Header -->
-    <header class="site-header">
-        <a href="index.html" class="logo" aria-label="Go back home" data-tooltip="Go back">
-            <span class="logo-mark" aria-hidden="true"></span>
-            <span class="logo-text">Data Scientist</span>
-            <i class="fa-solid fa-angle-left logo-arrow" aria-hidden="true"></i>
-        </a>
-    </header>
-
     <main>
-
-        <!-- 404 Section -->
-        <section class="hero" style="text-align: center; min-height: 65vh; justify-content: center;">
-            <p class="eyebrow" style="justify-content: center;">
+        <!-- 404 Section (Sin Header, centrado vertical y horizontalmente) -->
+        <section class="hero" style="min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding-inline: 1.5rem;">
+            
+            <p class="eyebrow" style="justify-content: center; margin-bottom: 1.5rem;">
                 <span class="eyebrow-line" aria-hidden="true"></span>
                 Error 404
             </p>
-            <h1 class="hero-title" style="margin-inline: auto; font-size: clamp(4rem, 12vw, 9rem);">Page not found.</h1>
-            <p class="page-lede" style="margin-inline: auto; text-align: center; margin-top: 1.5rem;">
+            
+            <h1 class="hero-title" style="font-size: clamp(4rem, 12vw, 9rem); margin: 0;">Page not found.</h1>
+            
+            <!-- Texto con el color de la Imagen 3 -->
+            <p class="page-lede" style="text-align: center; margin-top: 1.5rem; color: var(--ink-muted); max-width: 550px;">
                 The page you are looking for doesn't exist or has been moved. Let's get you back on track.
             </p>
             
-            <a href="index.html" style="display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 3rem; font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500; transition: opacity 0.3s;">
+            <!-- Botón con la estética de la Imagen 2 -->
+            <a href="index.html" style="display: inline-flex; align-items: center; gap: 0.6rem; margin-top: 3.5rem; padding: 0.85rem 1.75rem; background: var(--ink); color: var(--bg); font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500; border-radius: 6px; text-decoration: none; transition: background 0.3s, transform 0.3s;" onmouseover="this.style.background='var(--accent)'; this.style.transform='translateY(-2px)';" onmouseout="this.style.background='var(--ink)'; this.style.transform='translateY(0)';">
                 Go back home <i class="fa-solid fa-arrow-right"></i>
             </a>
+            
         </section>
-
     </main>
 
     <!-- Footer -->
