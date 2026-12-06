@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F5F0E6" />
+    <title>Python — Camilo Garcia</title>
+    <meta name="description"
+        content="Python projects: fundamentals, automation, scripts, and building from scratch." />
+
+    <link rel="icon" href="../assets/images/favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="../css/python.css" />
+
+    <!-- Modal hidden state override -->
+    <style>
+        .modal[hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="../index.html#explore" class="logo" aria-label="Home">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="logo-text">Data Scientist</span>
+        </a>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="page-hero" aria-labelledby="page-title">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="./">Projects</a>
+                <span class="breadcrumb-sep" aria-hidden="true">/</span>
+                <span class="breadcrumb-current" aria-current="page">Python</span>
+            </nav>
+
+            <p class="eyebrow">
+                <span class="eyebrow-line" aria-hidden="true"></span>
+                Category 01
+            </p>
+
+            <h1 id="page-title" class="page-title">Python</h1>
+
+            <p class="page-lede">
+                Fundamentals, automation, and scripts built from scratch.
+                Each entry documents the goal, technical decisions, and
+                what I learned in the process, along with the code and —when
+                applicable— a functional demo.
+            </p>
+        </section>
+
+        <!-- Projects List -->
+        <section class="section" aria-labelledby="list-title">
+            <header class="section-head">
+                <span class="section-index">01</span>
+                <h2 id="list-title" class="section-title">Projects</h2>
+                <span class="section-count">03 entries</span>
+            </header>
+
+            <ul class="projects">
+                <li class="project">
+                    <span class="project-num">01</span>
+
+                    <div class="project-body">
+                        <h3 class="project-title">ODONTHO SMART</h3>
+                        <p class="project-desc">
+                            A Python-based system that automates dental waste labeling, calculates expiration dates, and manages records through a CSV file.
+                        </p>
+                        <ul class="project-tags">
+                            <li>Academic project</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-links">
+                        <button class="project-action" data-code="code/01-odontho-smart.py" data-title="ODONTHO SMART">
+                            Code <span aria-hidden="true">↗</span>
+                        </button>
+                        <button class="project-action project-action--readme" data-readme="code/readme/01-odontho-smart.txt" data-title="ODONTHO SMART">
+                            Readme <span aria-hidden="true">↗</span>
+                        </button>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Modal -->
+        <div class="modal" id="project-modal" hidden>
+            <div class="modal-backdrop" data-close></div>
+
+            <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+                <header class="modal-bar">
+                    <h3 class="modal-title" id="modal-title">Project</h3>
+
+                    <div class="modal-actions">
+                        <span class="modal-lang">python</span>
+                        
+                        <button class="modal-download" id="modal-download-btn" type="button" aria-label="Download code">
+                            <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+                                <path d="M8 2v8m0 0l-3-3m3 3l3-3M3 13h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Download</span>
+                        </button>
+                        
+                        <button class="modal-close" data-close aria-label="Close">
+                            <svg viewBox="0 0 14 14" width="12" height="12" aria-hidden="true">
+                                <path d="M1.5 1.5L12.5 12.5M12.5 1.5L1.5 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </header>
+                
+                <div class="modal-body"></div> 
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="footer-top">
+            <div class="footer-col">
+                <span class="footer-label">Contact</span>
+                <a class="footer-mail" href="mailto:kamilo282009@outlook.com">kamilo282009@outlook.com</a>
+            </div>
+
+            <div class="footer-col footer-col--end">
+                <span class="footer-label">Connect</span>
+                <ul class="socials">
+                    <li><a href="#" rel="noopener">Aa</a></li>
+                    <li><a href="#" rel="noopener">Aa</a></li>
+                    <li><a href="#" rel="noopener">Aa</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-meta">
+                <span id="local-time">--:--</span> · Bogotá
+            </p>
+            <p class="footer-copy">
+                © <span id="year">2026</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+    <script src="../js/projects.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+# ============================================================
+# CODE
+# ============================================================
+
+# ===---------------------------------------------------------
+# 1 - PROJECTS
+# ===---------------------------------------------------------
+
+# --- Python
+
+<li class="project">
+    <span class="project-num">NUMERO_DEL_PROYECTO</span>
+
+    <div class="project-body">
+        <h3 class="project-title">NOMBRE_DEL_PROYECTO</h3>
+        <p class="project-desc">
+            DESCRIPCIÓN_BREVE_DEL_PROYECTO_Y_SU_FUNCIONALIDAD.
+        </p>
+        <ul class="project-tags">
+            <li>ETIQUETA_1</li>
+            <li>ETIQUETA_2</li>
+        </ul>
+    </div>
+
+    <div class="project-links">
+        <button class="project-action" data-code="code/NOMBRE_DEL_ARCHIVO.py" data-title="NOMBRE_DEL_PROYECTO">
+            Code <span aria-hidden="true">↗</span>
+        </button>
+        <button class="project-action project-action--readme" data-readme="code/readme/NOMBRE_DEL_ARCHIVO.txt" data-title="NOMBRE_DEL_PROYECTO">
+            Readme <span aria-hidden="true">↗</span>
+        </button>
+    </div>
+</li>
+
+
+# ===---------------------------------------------------------
+# 2 - CERTIFICATIONS
+# ===---------------------------------------------------------
+
+# --- Earned
+
+<li>
+    <a href="../assets/certifications/NOMBRE_DE_LA_IMAGEN_O_PDF.jpg" class="cert" target="_blank" rel="noopener">
+        <span class="cert-num">NUMERO_DE_LA_TARJETA</span>
+        <span class="cert-arrow" aria-hidden="true">↗</span>
+
+        <h3 class="cert-title">TÍTULO_DEL_CERTIFICADO</h3>
+
+        <p class="cert-desc">
+            DESCRIPCIÓN_BREVE_DEL_CERTIFICADO_Y_HABILIDADES.
+        </p>
+
+        <ul class="cert-tags">
+            <li>ETIQUETA_1</li>
+            <li>ETIQUETA_2</li>
+        </ul>
+
+        <div class="cert-foot">
+            <span class="cert-issuer">EMISOR_DEL_CERTIFICADO</span>
+            <span class="cert-sep" aria-hidden="true">·</span>
+            <span class="cert-date">AÑO</span>
+        </div>
+    </a>
+</li>
+
+
+# --- In progress
+
+<li>
+    <div class="cert cert--progress">
+        <span class="cert-num">NUMERO_DE_LA_TARJETA</span>
+
+        <h3 class="cert-title">TÍTULO_DEL_CERTIFICADO</h3>
+
+        <p class="cert-desc">
+            DESCRIPCIÓN_BREVE_DE_LO_QUE_ESTÁS_APRENDIENDO.
+        </p>
+
+        <ul class="cert-tags">
+            <li>ETIQUETA_1</li>
+            <li>ETIQUETA_2</li>
+        </ul>
+
+        <div class="cert-foot">
+            <span class="cert-issuer">EMISOR_DEL_CERTIFICADO</span>
+            <span class="cert-sep" aria-hidden="true">·</span>
+            <span class="cert-status">In progress</span>
+        </div>
+    </div>
+</li>

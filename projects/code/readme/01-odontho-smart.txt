@@ -1,0 +1,270 @@
+
+============================================================
+ODONTHO SMART
+Sistema automático de rotulado de residuos odontológicos
+============================================================
+
+
+1. DESCRIPCIÓN DEL PROYECTO
+------------------------------------------------------------
+
+ODONTHO SMART es una aplicación desarrollada en Python que
+automatiza la generación de rótulos para residuos odontológicos.
+
+El programa permite seleccionar un consultorio, un higienista
+y un tipo de residuo. A partir de esta información, genera
+automáticamente un rótulo con la fecha y hora de rotulado,
+además de calcular su fecha de vencimiento.
+
+También cuenta con un sistema de almacenamiento y consulta
+de registros mediante un archivo CSV, desde el cual es posible
+visualizar y eliminar registros anteriores.
+
+
+2. REQUISITOS DEL SISTEMA
+------------------------------------------------------------
+
+Para ejecutar ODONTHO SMART se requiere:
+
+- Tener Python 3.6 o una versión posterior instalado.
+- Disponer de un sistema operativo Windows, macOS o Linux.
+- Contar con una consola o terminal que permita ejecutar
+  programas de Python.
+
+IMPORTANTE:
+Python debe estar instalado y configurado correctamente
+en el equipo. El programa no funciona de manera independiente
+sin un intérprete de Python.
+
+
+3. BIBLIOTECAS UTILIZADAS
+------------------------------------------------------------
+
+El programa utiliza exclusivamente bibliotecas incluidas
+en la instalación estándar de Python.
+
+Bibliotecas utilizadas:
+
+- datetime:
+  Permite obtener la fecha y hora actuales y calcular la
+  fecha de vencimiento de los rótulos.
+
+- sys:
+  Proporciona la función exit(), utilizada para finalizar
+  la ejecución del programa.
+
+- textwrap:
+  Permite organizar y alinear los textos mostrados en
+  la consola.
+
+- csv:
+  Permite crear, leer, escribir y actualizar el historial
+  de rótulos mediante archivos CSV.
+
+- os:
+  Permite comprobar la existencia de archivos y limpiar
+  la consola según el sistema operativo.
+
+IMPORTANTE:
+Todas las bibliotecas utilizadas pertenecen a la biblioteca
+estándar de Python. Esto significa que se instalan
+automáticamente junto con Python y no requieren instalaciones
+individuales mediante pip.
+
+
+3.1. VERIFICAR LA INSTALACIÓN DE PYTHON
+------------------------------------------------------------
+
+Antes de ejecutar el programa, abrir el Símbolo del sistema
+(CMD) de Windows.
+
+Escribir el siguiente comando:
+
+python --version
+
+Si el sistema no reconoce el comando anterior, intentar:
+
+py --version
+
+El sistema debe mostrar la versión de Python instalada.
+
+
+3.2. VERIFICAR LAS BIBLIOTECAS
+------------------------------------------------------------
+
+Para comprobar que todas las bibliotecas necesarias están
+disponibles, ejecutar el siguiente comando en CMD:
+
+python -c "import datetime, sys, textwrap, csv, os; print('Todas las bibliotecas están disponibles')"
+
+Si el sistema no reconoce python, intentar:
+
+py -c "import datetime, sys, textwrap, csv, os; print('Todas las bibliotecas están disponibles')"
+
+Si aparece el mensaje:
+
+Todas las bibliotecas están disponibles
+
+La instalación está lista para ejecutar ODONTHO SMART.
+
+
+4. ORGANIZACIÓN DE LOS ARCHIVOS
+------------------------------------------------------------
+
+Para garantizar el funcionamiento correcto del programa,
+se recomienda mantener todos los archivos del proyecto
+dentro de una misma carpeta llamada 'ODONTHO_SMART'.
+
+Estructura recomendada:
+
+ODONTHO_SMART/
+│
+├── odontho_smart.py
+├── README.txt
+└── historial_rotulos.csv
+
+El archivo 'historial_rotulos.csv' se genera automáticamente
+cuando se ejecuta el programa por primera vez.
+
+Este archivo almacena los registros generados y se actualiza
+cada vez que se crea o elimina un rótulo.
+
+IMPORTANTE:
+No se debe ejecutar el programa directamente desde la carpeta
+Descargas. Se recomienda trasladar la carpeta del proyecto
+a una ubicación de fácil acceso, como Documentos o Escritorio.
+
+Para que el historial se genere en la misma carpeta del
+proyecto, se debe ejecutar el programa desde esa ubicación.
+
+
+5. INSTALACIÓN Y EJECUCIÓN
+------------------------------------------------------------
+
+PASO 1. Instalar Python.
+
+Si el equipo no cuenta con Python, se debe descargar e instalar
+desde su página oficial:
+
+https://www.python.org/downloads/
+
+PASO 2. Ubicar el proyecto.
+
+Guardar la carpeta ODONTHO_SMART en una ubicación accesible
+del equipo, evitando utilizar directamente la carpeta
+Descargas.
+
+PASO 3. Abrir un entorno de desarrollo (IDE).
+
+Se recomienda utilizar Spyder como entorno de desarrollo 
+para ejecutar ODONTHO SMART.
+
+Abrir Spyder y cargar el archivo odontho_smart.py desde 
+la carpeta del proyecto. Verificar que el archivo se 
+encuentre correctamente abierto antes de continuar con 
+la ejecución del programa.
+
+PASO 4. Ajustar el espacio de visualización.
+
+Se recomienda ampliar el área de la consola IPython 
+de Spyder y ajustar su tamaño para disponer de 
+suficiente espacio horizontal y vertical.
+
+Es importante mantener un ancho adecuado de la consola 
+para que los rótulos, mensajes y elementos visuales 
+del programa se muestren correctamente, evitando saltos de 
+línea innecesarios o textos desalineados.
+
+PASO 5. Ejecutar el programa.
+
+Con el archivo odontho_smart.py abierto en Spyder, 
+presionar el botón Run (F5) para iniciar la ejecución del programa.
+
+También se puede utilizar la opción Run → Run desde la barra de herramientas.
+
+PASO 6. Comprobar el funcionamiento.
+
+Al ejecutar el archivo, Spyder mostrará la consola IPython con la pantalla 
+de bienvenida de ODONTHO SMART y el menú principal.
+
+Verificar que el programa permita interactuar con sus opciones y 
+que pueda generar correctamente el archivo historial_rotulos.csv 
+en el directorio de trabajo configurado en Spyder.
+
+
+6. ALMACENAMIENTO DE INFORMACIÓN
+------------------------------------------------------------
+
+La información se almacena en un archivo con formato CSV
+(Comma-Separated Values).
+
+Nombre del archivo:
+
+historial_rotulos.csv
+
+El archivo contiene las siguientes columnas:
+
+- Consultorio
+- Higienista
+- Residuo
+- Fecha_rotulado
+- Hora_rotulado
+- Fecha_vencimiento
+
+El historial se crea automáticamente si no existe o si
+se encuentra vacío.
+
+Los registros se conservan entre ejecuciones del programa,
+por lo que no es necesario generarlos nuevamente cada vez
+que se inicia la aplicación.
+
+
+7. CONSIDERACIONES IMPORTANTES
+------------------------------------------------------------
+
+- No eliminar ni modificar manualmente el archivo
+  historial_rotulos.csv mientras se está ejecutando
+  el programa.
+
+- Si el archivo CSV está abierto en Excel u otro programa
+  que impida su modificación, algunas operaciones de
+  almacenamiento o eliminación podrían no completarse.
+
+- Si aparece un mensaje indicando que no fue posible
+  guardar o eliminar un registro, cerrar el archivo CSV
+  y volver a intentar la operación.
+
+- No cambiar el nombre del archivo principal ni el nombre
+  del archivo .csv.
+
+- Mantener el archivo Python y el historial dentro de la
+  carpeta del proyecto.
+
+- La fecha y hora utilizadas por el programa dependen
+  de la configuración del reloj del equipo.
+
+
+8. COMPATIBILIDAD Y PORTABILIDAD
+------------------------------------------------------------
+
+ODONTHO SMART está desarrollado utilizando herramientas
+incluidas en Python, por lo que no depende de bibliotecas
+externas ni de instalaciones adicionales mediante pip.
+
+Puede ejecutarse en equipos con Windows, macOS o Linux,
+siempre que cuenten con una versión compatible de Python
+y los permisos necesarios para leer y escribir archivos.
+
+La ejecución también puede depender de las restricciones
+establecidas por el entorno de desarrollo o la plataforma
+utilizada para ejecutar el programa.
+
+Si se utiliza un entorno académico o institucional,
+se recomienda verificar previamente si existen restricciones
+para ejecutar archivos Python, crear archivos CSV o acceder
+a determinadas ubicaciones del equipo.
+
+
+============================================================
+                    FIN DEL DOCUMENTO
+============================================================
