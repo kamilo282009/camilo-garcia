@@ -2,6 +2,14 @@
 # CODE
 # ============================================================
 
+# Ejecutar en terminal raíz del proyecto (index.html)
+
+git add .
+git commit -m "Agregando nuevo proyecto"
+git push
+
+
+
 # ===---------------------------------------------------------
 # 1 - PROJECTS
 # ===---------------------------------------------------------
