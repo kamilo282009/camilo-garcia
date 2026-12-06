@@ -571,11 +571,23 @@ main,
 }
 
 .socials a {
-    transition: color 0.3s var(--ease);
-}
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.3s var(--ease), transform 0.3s var(--ease);}
 
 .socials a:hover {
     color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.socials a:hover i {
+    color: var(--accent) !important;
+    transform: scale(1.1);
+}
+
+.socials i {
+    font-size: 1.1rem;
+    transition: color 0.3s var(--ease), transform 0.3s var(--ease);
 }
 
 .footer-bottom {
@@ -670,4 +682,20 @@ main,
         --ink-muted: #4A4438;
         --line: #C5BA9F;
     }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--line-strong);
+    border-radius: 5px;
+    border: 2px solid var(--bg);
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-deep);
 }
