@@ -4,9 +4,11 @@
 
 # Ejecutar en terminal raíz del proyecto (index.html)
 
-git add .
-git commit -m "Agregando nuevo proyecto"
-git push
+1. /home/camilo-garcia/OneDrive/Personal/portfolio
+2. Ctrl + s
+3. | git add .
+   | git commit -m "Aa"
+   | git push
 
 
 
